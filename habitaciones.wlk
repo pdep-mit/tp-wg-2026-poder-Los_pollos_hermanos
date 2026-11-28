@@ -101,7 +101,7 @@ object controles {
 
   // Con la mochila abierta Wachington no se mueve ni interactua
   method siEstaJugando(accion) {
-    if (!panelMochila.estaAbierto() && !dialogo.estaVisible()) accion.apply()
+    if (!panelMochila.estaAbierto() && !dialogo.estaVisible() && wachington.objetivo().permiteJugar()) accion.apply()
   }
 }
 

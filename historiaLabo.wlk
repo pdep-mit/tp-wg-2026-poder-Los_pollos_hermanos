@@ -88,4 +88,5 @@ object objetivoNotificarRasta inherits ObjetivoTpEnCurso {
 
 object objetivoJuegoTerminado inherits Objetivo {
   override method descripcion() = "JUEGO TERMINADO"
+  override method permiteJugar() = false
 }

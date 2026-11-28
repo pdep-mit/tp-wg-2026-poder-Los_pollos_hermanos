@@ -5,6 +5,7 @@ import dialogos.*
 // para los diálogos default
 class Objetivo {
   method descripcion()
+  method permiteJugar() = true
 
   method interactuarConPortero() { dialogo.decir(portero, "Bienvenido a la facultad", "sonido/portero-6.mp3") }
   method interactuarConTecnico() { dialogo.decir(tecnico, "Hasta que no me consigas la llave, no puedo hacer nada", "sonido/tecnico-5.mp3") }

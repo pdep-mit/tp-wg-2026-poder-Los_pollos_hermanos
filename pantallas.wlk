@@ -67,7 +67,7 @@ object pantallaContexto {
 object pantallaFinal {
   method mostrar() {
     game.clear()
-    musica.pausar()
     game.addVisual(imagenFinal)
+    musica.pausar()
   }
 }

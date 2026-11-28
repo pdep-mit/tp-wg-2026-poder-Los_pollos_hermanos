@@ -23,12 +23,12 @@ object musica {
   }
   
   method pausar() {
+    if (sonido != null && !pausada) sonido.pause()
     pausada = true
-    if (sonido != null) sonido.pause()
   }
   
   method reanudar() {
+    if (sonido != null && pausada) sonido.resume()
     pausada = false
-    if (sonido != null) sonido.resume()
   }
 }
